@@ -1,0 +1,6 @@
+{
+  "name": "Khancable Billing book",
+  "description": "100% offline Cable TV and DTH ledger book with editable customer profiles, multiple STB and Viewing Card tracking, Khatabook-style transactions, bulk monthly billing, PDF receipts, and JSON/CSV backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

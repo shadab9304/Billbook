@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Khancable Billing book</string>
+    <string name="cd_app_logo">Khancable Billing book logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search customers, STB, or Viewing Card</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_customer">Add new customer</string>
+    <string name="cd_scan_barcode">Scan barcode or QR code</string>
+    <string name="cd_call_customer">Call customer</string>
+    <string name="cd_sms_customer">Send SMS reminder</string>
+    <string name="cd_whatsapp_customer">Open WhatsApp message</string>
+    <string name="cd_share_pdf">Share PDF receipt</string>
+    <string name="cd_print_pdf">Print receipt</string>
+    <string name="cd_edit_customer">Edit customer and STB details</string>
+    <string name="cd_delete_item">Delete record</string>
+    <string name="cd_empty_ledger">Empty ledger illustration</string>
+</resources>
